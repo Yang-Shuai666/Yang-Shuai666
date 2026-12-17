@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212">
+<title>Yang-Shuai666 • AI Research and Engineering</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#09182d"/><stop offset="1" stop-color="#143453"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#66e7db"/><stop offset="1" stop-color="#889aff"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#a1c5fa" opacity=".22"/></pattern>
+</defs>
+<rect width="960" height="212" rx="14" fill="url(#bg)"/>
+<rect x="490" width="462" height="212" fill="url(#dots)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.4">
+<path opacity="1" d="M496 135 C609 145 623 -62 728 104 S858 34 960 55"/>
+<path opacity=".52" d="M496 137 C609 137 623 -50 728 106 S858 32 960 60"/>
+<path opacity=".52" d="M496 139 C609 129 623 -38 728 108 S858 30 960 65"/>
+<path opacity=".52" d="M496 141 C609 121 623 -26 728 110 S858 28 960 70"/>
+<path opacity=".52" d="M496 143 C609 113 623 -14 728 112 S858 26 960 75"/>
+<path opacity="1" d="M496 145 C609 105 623 -2 728 114 S858 24 960 80"/>
+<path opacity=".52" d="M496 147 C609 97 623 10 728 116 S858 22 960 85"/>
+<path opacity=".52" d="M496 149 C609 89 623 22 728 118 S858 20 960 90"/>
+<path opacity=".52" d="M496 151 C609 81 623 34 728 120 S858 18 960 95"/>
+<path opacity=".52" d="M496 153 C609 73 623 46 728 122 S858 16 960 100"/>
+<path opacity="1" d="M496 155 C609 65 623 58 728 124 S858 14 960 105"/>
+<path opacity=".52" d="M496 157 C609 57 623 70 728 126 S858 12 960 110"/>
+<path opacity=".52" d="M496 159 C609 49 623 82 728 128 S858 10 960 115"/>
+<path opacity=".52" d="M496 161 C609 41 623 94 728 130 S858 8 960 120"/>
+<path opacity=".52" d="M496 163 C609 33 623 106 728 132 S858 6 960 125"/>
+<path opacity="1" d="M496 165 C609 25 623 118 728 134 S858 4 960 130"/>
+<path opacity=".52" d="M496 167 C609 17 623 130 728 136 S858 2 960 135"/>
+<path opacity=".52" d="M496 169 C609 9 623 142 728 138 S858 0 960 140"/>
+<path opacity=".52" d="M496 171 C609 1 623 154 728 140 S858 -2 960 145"/>
+<path opacity=".52" d="M496 173 C609 -7 623 166 728 142 S858 -4 960 150"/>
+<path opacity="1" d="M496 175 C609 -15 623 178 728 144 S858 -6 960 155"/>
+<path opacity=".52" d="M496 177 C609 -23 623 190 728 146 S858 -8 960 160"/>
+<path opacity=".52" d="M496 179 C609 -31 623 202 728 148 S858 -10 960 165"/>
+</g>
+<g font-family="Consolas, monospace" fill="#74ebdb">
+<text x="46" y="53" font-size="16" letter-spacing="3">YS  /  RESEARCH NOTES</text>
+<text x="43" y="121" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" fill="#f3f8ff">Yang-Shuai666</text>
+<text x="47" y="167" font-size="19" fill="#bcd6f6">Retrieval · Agents · Evaluation</text>
+</g></svg>
